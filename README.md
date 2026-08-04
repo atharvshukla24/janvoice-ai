@@ -64,46 +64,7 @@ When the MP loads their dashboard, the service compiles all unresolved grievance
 
 ---
 
-## 🚀 Quick Local Setup Setup
 
-### ⚙️ Prerequisites
-*   Java SDK 17 or higher.
-*   Node.js (v18+).
-*   MySQL Server (port 3306).
-*   A Gemini API Key (obtain from Google AI Studio).
-
-### 🖥️ 1. Database Setup
-Create a local MySQL database named `janvoice_ai`:
-```sql
-CREATE DATABASE janvoice_ai;
-```
-Configure your credentials in `backend/src/main/resources/application.properties` (defaults are set for username: `root`, password: `root` on standard port 3306).
-
-### ☕ 2. Running the Spring Boot Backend
-Configure your Gemini API Key in the environment shell:
-```powershell
-# Windows PowerShell
-$env:GEMINI_API_KEY="AIzaSyYourApiKeyHere..."
-
-# Linux / macOS
-export GEMINI_API_KEY="AIzaSyYourApiKeyHere..."
-```
-
-Navigate to the `backend/` directory and start:
-```bash
-mvn spring-boot:run
-```
-The database tables and mock users will automatically populate on bootstrap!
-
-### ⚛️ 3. Running the React Frontend
-Navigate to the `frontend/` directory, install packages, and spin up the Vite development server:
-```bash
-npm install
-npm run dev
-```
-Open your browser and navigate to `http://localhost:5173`.
-
----
 
 ## ⚡ Hackathon Live Demo Walkthrough
 To make judging evaluations as seamless as possible, we have incorporated **credentials autofill buttons** on the sign-in screen:
