@@ -65,15 +65,3 @@ When the MP loads their dashboard, the service compiles all unresolved grievance
 ---
 
 
-
-## ⚡ Hackathon Live Demo Walkthrough
-To make judging evaluations as seamless as possible, we have incorporated **credentials autofill buttons** on the sign-in screen:
-
-1.  **Log in as a Citizen**:
-    - Click **Autofill Citizen (Ward 5)** and sign in.
-    - Click **Voice Record (Hindi)** to simulate a citizen speaking Hindi. The system automatically registers Hindi text.
-    - Click **File Complaint**. The backend invokes Gemini: translating it to English, matching it as category `SANITATION` / urgency `HIGH`, detecting it as duplicate, and adding an upvote directly to the existing Ward 5 sewer issue!
-2.  **Log in as an MP**:
-    - Click **Autofill MP Dashboard** and sign in.
-    - View aggregate count metrics, category distribution graphs, and the **Gemini AI Executive Briefing** summarizing active Ward constituency concerns.
-    - Transition complaint statuses from `Pending` → `In Progress` → `Resolved` and see priorities dynamically re-sort!
